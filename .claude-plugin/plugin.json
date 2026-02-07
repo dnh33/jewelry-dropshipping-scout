@@ -1,0 +1,24 @@
+{
+  "name": "jewelry-dropshipping-scout",
+  "description": "Autonomous jewelry dropshipping scout agent for the Danish market. Researches trends across TikTok, Pinterest, Google Trends, and Instagram. Evaluates suppliers (CJdropshipping, Spocket, Modalyst). Calculates margins with 25% Danish VAT. Checks EU/REACH compliance. Analyzes Danish competitors (Pilgrim, Pernille Corydon, Maanesten). Generates structured product opportunity reports. Includes deep knowledge skill with 7 reference domains covering Danish market analysis, EU compliance, economics, trend research, supplier database, competitive intelligence, and seasonal strategy.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Danish Jewelry Market Intelligence"
+  },
+  "keywords": [
+    "jewelry",
+    "dropshipping",
+    "danish-market",
+    "denmark",
+    "e-commerce",
+    "trend-analysis",
+    "supplier-evaluation",
+    "eu-compliance",
+    "reach-regulation",
+    "product-research",
+    "smykker",
+    "webshop",
+    "tiktok-trends",
+    "margin-calculator"
+  ]
+}
